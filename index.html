@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+button{
+    font-size:40px;
+    padding:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button onclick="wake()">
+TURN ON PC
+</button>
+
+<script>
+
+async function wake(){
+
+    await fetch("https://wol-server-1oxp.onrender.com/wake");
+
+    alert("sent");
+}
+
+</script>
+
+</body>
+
+</html>
